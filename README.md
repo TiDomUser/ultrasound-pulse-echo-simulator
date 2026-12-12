@@ -80,7 +80,7 @@ Reflector depth is estimated as:
 
 $$
 z = \frac{c\tau}{2}
-$$.
+$$
 
 ### Acoustic Attenuation
 A simplified depth-dependent acoustic attenuation model is implemented using an attenuation coefficient of 0.5 dB/(cm·MHz).
